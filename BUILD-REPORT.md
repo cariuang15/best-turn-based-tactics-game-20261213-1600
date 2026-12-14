@@ -22,3 +22,28 @@ score-optimization (simulate → balance → re-simulate loop).
 - Headless Chromium screenshots 1280×720 JPEG 70–124 KiB: cover
   battle, move overlay, damage preview, victory. Visually inspected.
 - `MAKEFUN_OUTPUT_DIR` dossier run and `makefun check`: see submit log.
+
+## v2 iteration (14 Dec 2026, resubmit before 23:00 WIB close)
+
+- Characters instead of icon discs: cloaked figures with heads, class
+  colours and weapons, name pills, HP bars with numbers, lantern glow for
+  heroes, horns/red eyes for enemies, crowned BOSS Warden, bobbing idle,
+  selection ring, guard/shield/cooldown badges.
+- Living battlefield: textured grass/forest/river with foam and sparkles,
+  railed lantern bridges, battlement Keep, vine ruins, stars, crescent
+  moon, objective bar (enemies/heroes remaining), step-by-step tutorial
+  footer, fuller side panel (ability + recharge, enemy intent list,
+  terrain legend, battle log).
+- Deeper tactics: telegraphed enemy intent (red dashed lines + incoming
+  damage list, same plan the AI executes), toggleable danger zone (D),
+  flanking (+2 dmg, +8% hit, called out in preview), Guard action (G,
+  +3 DEF), ability recharge round, Warden enrage at half HP (+3 ATK),
+  smarter AI (expected-damage scoring, ranged units keep distance),
+  S/A/B/C victory rank with damage/healing stats.
+- Balance: heroes +4 HP each, Lantern Mend 14, hexer/raider ATK -1,
+  Warden 36 HP. Node simulation, competent hero bot vs AI, 8 seeds:
+  6 victories (rounds 8-14, 1-3 heroes standing), 2 defeats — challenging
+  but winnable; a human reading intent telegraphs does better.
+- Headless Chromium screenshots 1280x720 (90-164 KiB): round-3 bridge
+  battle with intent lines, rogue move range, flanking lethal preview,
+  S-rank victory. Visually inspected.

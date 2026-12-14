@@ -23,10 +23,20 @@ node serve.ts
   the attack range. Hovering an enemy shows a **damage preview**: damage,
   hit chance, cover effect, counterattack, and whether the blow is lethal.
 - **A** arms the class ability: Aegis Wall (shield allies), Piercing Volley
-  (ignore forest cover), Ember Burst (splash), Lantern Mend (heal 12),
-  Backstab (+6 from forest or hill).
+  (ignore forest cover), Ember Burst (splash), Lantern Mend (heal 14),
+  Backstab (+6 from forest or hill). Abilities recharge for a round after
+  use (⏳ on the hero), so timing them matters.
+- **Flanking:** an ally standing beside your target adds +2 damage and
+  +8% hit — the preview calls it out. **G** guards (+3 DEF until next
+  round) instead of attacking.
+- **Enemy intent is telegraphed:** red dashed lines show exactly who each
+  enemy will strike next phase (☠ = lethal), and the side panel lists the
+  incoming damage. The faint red **danger zone** (**D** toggles it) marks
+  every tile an enemy can reach and hit. Move, guard, or kill the attacker.
 - **E** ends the turn; the enemy AI advances over the bridges, focuses
-  wounded heroes, and prefers defensive ground. **R** restart, **M** mute.
+  wounded heroes, keeps ranged units back, and prefers defensive ground.
+  At half health the Warden **enrages** (+3 ATK). Victory earns an
+  S/A/B/C rank with damage/healing stats. **R** restart, **M** mute.
 - Terrain decides plans: teak forest +2 DEF, hill +1 DEF and +1 range for
   ranged units, ruins +1 DEF, the Lantern Keep +3 DEF, and the river is
   impassable except at the two bridges.
@@ -51,6 +61,7 @@ and all sound synthesised in code:
 - `game/src/audio.js` — synthesised effects
 - `main.ts` / `serve.ts` / `vendor/makefun-game.ts` — kit hand-in
 
-Screenshots show the bridge battle with move overlay, a hero choosing
-position, an archer's damage preview against a hexer, and victory.
+Screenshots show the round-3 bridge battle with enemy-intent telegraphs
+and the danger zone, a rogue choosing position, an archer's flanking
+lethal damage preview against a hexer, and the S-rank victory screen.
 See `BUILD-REPORT.md` for the local verification record.
